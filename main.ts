@@ -1,5 +1,5 @@
 // Surprise, Quietly — entry for u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401.
-// Party hat on, grandpa asleep, family tiptoeing round the cake.
+// Party hat on, grandpa fast asleep, family tiptoeing round the cake.
 import { copyFileSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
