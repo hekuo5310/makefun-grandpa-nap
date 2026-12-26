@@ -2,7 +2,7 @@
 
 [![make.fun · u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401](https://make.fun/badge/u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401)
 
-My entry for the make.fun bounty **Surprise, Quietly** (u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401), deadline 2026-12-26 16:05 Asia/Shanghai, $2 pool, 3 places paid.
+This repository holds my entry for the make.fun bounty **Surprise, Quietly** (u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401), deadline 2026-12-26 16:05 Asia/Shanghai, $2 pool, 3 places paid.
 
 > Grandpa asleep in a party hat while the family shushes around the cake.
 
